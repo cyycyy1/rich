@@ -1,0 +1,945 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-03-05",
+    "totalTopics": 50,
+    "publishedCount": 0,
+    "draftedCount": 10
+  },
+  "categories": {
+    "对比评测": {
+      "description": "两款或多款AI工具的横向对比，帮助读者做选择决策",
+      "icon": "vs",
+      "priority": "high"
+    },
+    "工具合集": {
+      "description": "某一领域/场景下的多款AI工具推荐合集",
+      "icon": "list",
+      "priority": "high"
+    },
+    "单品评测": {
+      "description": "深度评测单款AI产品，全面分析优缺点",
+      "icon": "review",
+      "priority": "medium"
+    },
+    "教程": {
+      "description": "AI工具使用教程和技巧分享",
+      "icon": "tutorial",
+      "priority": "medium"
+    },
+    "实用教程": {
+      "description": "结合具体场景的AI应用实操教程",
+      "icon": "hands-on",
+      "priority": "medium"
+    },
+    "趋势": {
+      "description": "AI行业趋势分析和前瞻预测",
+      "icon": "trend",
+      "priority": "low"
+    }
+  },
+  "topics": [
+    {
+      "id": 1,
+      "title": "ChatGPT vs Claude：2026年最强AI助手深度对比",
+      "category": "对比评测",
+      "keywordIds": [
+        1
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "核心选题，搜索量大，长尾效应好",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 2,
+      "title": "2026年最值得用的10款AI写作工具",
+      "category": "工具合集",
+      "keywordIds": [
+        2
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "合集类文章收藏率高",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 3,
+      "title": "Kimi深度评测：国产AI助手到底好不好用？",
+      "category": "单品评测",
+      "keywordIds": [
+        3,
+        46
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "国产AI热度高，容易获得关注",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 4,
+      "title": "用AI写出爆款文案的5个技巧",
+      "category": "教程",
+      "keywordIds": [
+        4
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "实用性强，容易获得收藏",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 5,
+      "title": "通义千问 vs 文心一言：谁才是国产AI王者？",
+      "category": "对比评测",
+      "keywordIds": [
+        5
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "国产AI对比，话题性强",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 6,
+      "title": "8个免费AI绘画工具推荐",
+      "category": "工具合集",
+      "keywordIds": [
+        6
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "免费+绘画双热点关键词",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 7,
+      "title": "普通人如何用AI提升10倍工作效率",
+      "category": "教程",
+      "keywordIds": [
+        7
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "面向大众，获客面广",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 8,
+      "title": "Claude Code 使用体验：AI编程助手的天花板？",
+      "category": "单品评测",
+      "keywordIds": [
+        8
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "自身使用经验，非常真实可信",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 9,
+      "title": "2026年AI行业5大趋势预测",
+      "category": "趋势",
+      "keywordIds": [
+        9
+      ],
+      "status": "drafted",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "趋势类内容传播性好",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 10,
+      "title": "用AI帮你做PPT：3分钟搞定一周的工作",
+      "category": "实用教程",
+      "keywordIds": [
+        10,
+        90
+      ],
+      "status": "drafted",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "痛点明确，搜索量大",
+      "draftedDate": "2026-03-05"
+    },
+    {
+      "id": 11,
+      "title": "DeepSeek深度评测：最强开源大模型实测",
+      "category": "单品评测",
+      "keywordIds": [
+        16
+      ],
+      "status": "pending",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "DeepSeek热度持续走高"
+    },
+    {
+      "id": 12,
+      "title": "AI视频生成工具大盘点：从入门到进阶",
+      "category": "工具合集",
+      "keywordIds": [
+        17
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "视频方向持续火热"
+    },
+    {
+      "id": 13,
+      "title": "Copilot vs Cursor：AI编程工具谁更强？",
+      "category": "对比评测",
+      "keywordIds": [
+        18
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "程序员群体精准"
+    },
+    {
+      "id": 14,
+      "title": "豆包AI全面评测：字节跳动的AI助手值得用吗？",
+      "category": "单品评测",
+      "keywordIds": [
+        25
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "大厂产品，自带流量"
+    },
+    {
+      "id": 15,
+      "title": "Gemini vs ChatGPT：谷歌能追上OpenAI吗？",
+      "category": "对比评测",
+      "keywordIds": [
+        35
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "国际AI竞争话题"
+    },
+    {
+      "id": 16,
+      "title": "AI论文写作全攻略：从选题到成稿",
+      "category": "工具合集",
+      "keywordIds": [
+        34
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "学生群体刚需"
+    },
+    {
+      "id": 17,
+      "title": "Prompt提示词终极指南：让AI听懂你的话",
+      "category": "教程",
+      "keywordIds": [
+        48
+      ],
+      "status": "pending",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "基础但持续有需求"
+    },
+    {
+      "id": 18,
+      "title": "用AI做副业：5种零成本赚钱方法",
+      "category": "实用教程",
+      "keywordIds": [
+        19
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "赚钱话题点击率高"
+    },
+    {
+      "id": 19,
+      "title": "免费AI工具大全：100+工具分类整理",
+      "category": "工具合集",
+      "keywordIds": [
+        13
+      ],
+      "status": "pending",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "超级合集，收藏率极高"
+    },
+    {
+      "id": 20,
+      "title": "ChatGPT Plus值不值得买？省钱替代方案全解析",
+      "category": "对比评测",
+      "keywordIds": [
+        30
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "决策类内容，转化率高"
+    },
+    {
+      "id": 21,
+      "title": "大学生必备10个AI工具：学习效率翻倍",
+      "category": "工具合集",
+      "keywordIds": [
+        79
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "学生群体大，传播性好"
+    },
+    {
+      "id": 22,
+      "title": "AI搜索引擎哪家强？Perplexity/秘塔/Kimi全对比",
+      "category": "对比评测",
+      "keywordIds": [
+        50,
+        42,
+        61
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "AI搜索新赛道"
+    },
+    {
+      "id": 23,
+      "title": "Sora来了！AI视频生成要革命了吗？",
+      "category": "单品评测",
+      "keywordIds": [
+        27
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "热点话题"
+    },
+    {
+      "id": 24,
+      "title": "AI Excel自动化：从此告别加班",
+      "category": "实用教程",
+      "keywordIds": [
+        24,
+        53
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "办公场景高频需求"
+    },
+    {
+      "id": 25,
+      "title": "国产AI大模型年度横评：6款主流产品实测",
+      "category": "对比评测",
+      "keywordIds": [
+        21
+      ],
+      "status": "pending",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "重量级内容，适合做长文"
+    },
+    {
+      "id": 26,
+      "title": "Midjourney新手入门完全指南",
+      "category": "教程",
+      "keywordIds": [
+        52
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "AI绘画入门刚需"
+    },
+    {
+      "id": 27,
+      "title": "AI翻译工具实测：DeepL/Google/百度谁最准？",
+      "category": "对比评测",
+      "keywordIds": [
+        15
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "实用对比类"
+    },
+    {
+      "id": 28,
+      "title": "AI简历优化实战：手把手教你写出高分简历",
+      "category": "实用教程",
+      "keywordIds": [
+        26
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "求职季节性热点"
+    },
+    {
+      "id": 29,
+      "title": "Coze扣子平台评测：零代码搭建AI应用",
+      "category": "单品评测",
+      "keywordIds": [
+        87,
+        85
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "字节平台，热度不错"
+    },
+    {
+      "id": 30,
+      "title": "AI音乐生成工具盘点：人人都能当作曲家",
+      "category": "工具合集",
+      "keywordIds": [
+        29,
+        77
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "AI音乐新兴赛道"
+    },
+    {
+      "id": 31,
+      "title": "WPS AI全面评测：办公软件的AI革命",
+      "category": "单品评测",
+      "keywordIds": [
+        92
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "WPS用户基数大"
+    },
+    {
+      "id": 32,
+      "title": "AI数字人工具大盘点：直播带货新玩法",
+      "category": "工具合集",
+      "keywordIds": [
+        64
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "电商+AI交叉热点"
+    },
+    {
+      "id": 33,
+      "title": "AI智能体是什么？2026年最值得关注的技术趋势",
+      "category": "趋势",
+      "keywordIds": [
+        69
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "Agent是技术新方向"
+    },
+    {
+      "id": 34,
+      "title": "AI设计工具推荐：设计师的效率神器",
+      "category": "工具合集",
+      "keywordIds": [
+        43
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "设计师群体精准"
+    },
+    {
+      "id": 35,
+      "title": "用AI自动剪辑视频：新手也能做出专业短视频",
+      "category": "实用教程",
+      "keywordIds": [
+        37,
+        70
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "短视频时代刚需"
+    },
+    {
+      "id": 36,
+      "title": "讯飞星火大模型最新评测：语音AI的实力派",
+      "category": "单品评测",
+      "keywordIds": [
+        54
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "讯飞品牌认知度高"
+    },
+    {
+      "id": 37,
+      "title": "Notion AI使用技巧：知识管理效率提升300%",
+      "category": "单品评测",
+      "keywordIds": [
+        23
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "Notion用户粘性高"
+    },
+    {
+      "id": 38,
+      "title": "AI英语学习工具推荐：告别哑巴英语",
+      "category": "工具合集",
+      "keywordIds": [
+        76,
+        91
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "英语学习永恒刚需"
+    },
+    {
+      "id": 39,
+      "title": "ChatGPT使用完全指南：从入门到精通",
+      "category": "教程",
+      "keywordIds": [
+        11
+      ],
+      "status": "pending",
+      "priority": "high",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "入门教程长尾流量好"
+    },
+    {
+      "id": 40,
+      "title": "AI读PDF对比：哪个工具最适合读论文？",
+      "category": "对比评测",
+      "keywordIds": [
+        44
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "学生和研究者需求"
+    },
+    {
+      "id": 41,
+      "title": "智谱清言评测：清华系AI大模型体验",
+      "category": "单品评测",
+      "keywordIds": [
+        33
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "国产AI补充选题"
+    },
+    {
+      "id": 42,
+      "title": "Stable Diffusion本地部署保姆级教程",
+      "category": "教程",
+      "keywordIds": [
+        72
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "技术向，但需求稳定"
+    },
+    {
+      "id": 43,
+      "title": "AI帮你写周报日报：打工人的摸鱼神器",
+      "category": "实用教程",
+      "keywordIds": [
+        59
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "职场人共鸣点"
+    },
+    {
+      "id": 44,
+      "title": "Dify开源AI平台评测：搭建你自己的AI应用",
+      "category": "单品评测",
+      "keywordIds": [
+        100
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "开源社区影响力"
+    },
+    {
+      "id": 45,
+      "title": "AI绘画Prompt技巧大全：画出你想要的画面",
+      "category": "教程",
+      "keywordIds": [
+        102
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "AI绘画刚需内容"
+    },
+    {
+      "id": 46,
+      "title": "AI数据分析工具推荐：让数据说话",
+      "category": "工具合集",
+      "keywordIds": [
+        31,
+        94
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "数据分析专业领域"
+    },
+    {
+      "id": 47,
+      "title": "腾讯混元大模型评测：鹅厂AI实力如何？",
+      "category": "单品评测",
+      "keywordIds": [
+        74
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "腾讯品牌自带流量"
+    },
+    {
+      "id": 48,
+      "title": "AI会议纪要神器：开会再也不怕漏重点",
+      "category": "工具合集",
+      "keywordIds": [
+        51
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "职场场景刚需"
+    },
+    {
+      "id": 49,
+      "title": "AI面试助手评测：求职季必备工具",
+      "category": "实用教程",
+      "keywordIds": [
+        32
+      ],
+      "status": "pending",
+      "priority": "medium",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "季节性热点"
+    },
+    {
+      "id": 50,
+      "title": "AI时代必备技能：不会被淘汰的5种能力",
+      "category": "趋势",
+      "keywordIds": [
+        107
+      ],
+      "status": "pending",
+      "priority": "low",
+      "platforms": [
+        "wechat",
+        "zhihu",
+        "xiaohongshu",
+        "blog"
+      ],
+      "publishDates": {},
+      "notes": "焦虑类话题传播性强"
+    }
+  ]
+}

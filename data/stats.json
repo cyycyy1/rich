@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-03-05",
+    "totalArticles": 0,
+    "totalPublished": 0
+  },
+  "platforms": {
+    "wechat": {
+      "name": "微信公众号",
+      "publishedCount": 0,
+      "articles": []
+    },
+    "zhihu": {
+      "name": "知乎",
+      "publishedCount": 0,
+      "articles": []
+    },
+    "xiaohongshu": {
+      "name": "小红书",
+      "publishedCount": 0,
+      "articles": []
+    },
+    "blog": {
+      "name": "GitHub Pages博客",
+      "publishedCount": 0,
+      "articles": []
+    }
+  },
+  "monthlyStats": []
+}

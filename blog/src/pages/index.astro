@@ -1,0 +1,122 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { getCollection } from 'astro:content';
+import FormattedDate from '../components/FormattedDate.astro';
+
+const posts = (await getCollection('blog')).sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="hero">
+				<h1>AI工具评测站</h1>
+				<p>深度评测主流AI工具，分享实用技巧，帮你找到最适合的AI助手</p>
+			</section>
+			<section class="latest-posts">
+				<h2>最新文章</h2>
+				<ul>
+					{
+						posts.map((post) => (
+							<li>
+								<a href={`/rich/blog/${post.id}/`}>
+									<h3>{post.data.title}</h3>
+									<p class="date">
+										<FormattedDate date={post.data.pubDate} />
+									</p>
+									<p class="description">{post.data.description}</p>
+								</a>
+							</li>
+						))
+					}
+				</ul>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+<style>
+	main {
+		width: 960px;
+		max-width: calc(100% - 2em);
+		margin: auto;
+		padding: 2em 0;
+	}
+	.hero {
+		text-align: center;
+		padding: 3em 1em;
+		margin-bottom: 2em;
+		background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+		border-radius: 12px;
+		color: white;
+	}
+	.hero h1 {
+		font-size: 2.5em;
+		margin: 0 0 0.5em;
+	}
+	.hero p {
+		font-size: 1.2em;
+		opacity: 0.9;
+		margin: 0;
+	}
+	.latest-posts h2 {
+		font-size: 1.5em;
+		margin-bottom: 1em;
+	}
+	.latest-posts ul {
+		list-style: none;
+		padding: 0;
+		display: grid;
+		gap: 1.5em;
+	}
+	.latest-posts li {
+		background: white;
+		border-radius: 8px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+		transition: transform 0.2s, box-shadow 0.2s;
+	}
+	.latest-posts li:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+	}
+	.latest-posts a {
+		display: block;
+		padding: 1.5em;
+		text-decoration: none;
+		color: inherit;
+	}
+	.latest-posts h3 {
+		margin: 0 0 0.5em;
+		font-size: 1.2em;
+		color: rgb(var(--black));
+	}
+	.latest-posts .date {
+		font-size: 0.85em;
+		color: rgb(var(--gray));
+		margin: 0 0 0.5em;
+	}
+	.latest-posts .description {
+		font-size: 0.95em;
+		color: rgb(var(--gray-dark));
+		margin: 0;
+		line-height: 1.6;
+	}
+	@media (max-width: 720px) {
+		.hero h1 {
+			font-size: 1.8em;
+		}
+		.hero p {
+			font-size: 1em;
+		}
+	}
+</style>

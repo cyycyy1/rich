@@ -1,0 +1,1089 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-03-05",
+    "totalKeywords": 108,
+    "usedCount": 10
+  },
+  "keywords": [
+    {
+      "id": 1,
+      "keyword": "ChatGPT vs Claude 对比",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 2,
+      "keyword": "AI写作工具推荐",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 3,
+      "keyword": "Kimi AI助手评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 4,
+      "keyword": "AI写文案技巧",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 5,
+      "keyword": "通义千问 vs 文心一言",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 6,
+      "keyword": "免费AI绘画工具",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 7,
+      "keyword": "AI提升工作效率",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 8,
+      "keyword": "Claude Code 评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 9,
+      "keyword": "2026年AI趋势预测",
+      "category": "趋势",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 10,
+      "keyword": "AI做PPT工具",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": true,
+      "usedDate": "2026-03-05"
+    },
+    {
+      "id": 11,
+      "keyword": "ChatGPT使用教程",
+      "category": "教程",
+      "tier": 1,
+      "difficulty": "high",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 12,
+      "keyword": "AI编程助手对比",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 13,
+      "keyword": "免费AI工具大全",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "high",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 14,
+      "keyword": "Midjourney vs Stable Diffusion",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 15,
+      "keyword": "AI翻译工具哪个好",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 16,
+      "keyword": "DeepSeek评测",
+      "category": "单品评测",
+      "tier": 1,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 17,
+      "keyword": "AI视频生成工具",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 18,
+      "keyword": "Copilot vs Cursor 编程",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 19,
+      "keyword": "AI做副业赚钱",
+      "category": "实用教程",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 20,
+      "keyword": "AI自动写文章",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 21,
+      "keyword": "国产AI大模型对比",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 22,
+      "keyword": "AI客服机器人搭建",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 23,
+      "keyword": "Notion AI 使用技巧",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 24,
+      "keyword": "AI Excel自动化",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 25,
+      "keyword": "豆包AI评测",
+      "category": "单品评测",
+      "tier": 1,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 26,
+      "keyword": "AI简历优化工具",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 27,
+      "keyword": "Sora AI视频评测",
+      "category": "单品评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 28,
+      "keyword": "AI学习路线推荐",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 29,
+      "keyword": "AI音乐生成工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 30,
+      "keyword": "ChatGPT Plus值不值得买",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 31,
+      "keyword": "AI数据分析工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 32,
+      "keyword": "AI面试助手工具",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 33,
+      "keyword": "智谱清言评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 34,
+      "keyword": "AI论文写作工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 35,
+      "keyword": "Gemini vs ChatGPT",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 36,
+      "keyword": "AI去水印工具",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 37,
+      "keyword": "AI自动剪辑视频",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 38,
+      "keyword": "AI生成小红书文案",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 39,
+      "keyword": "百度文心一言深度评测",
+      "category": "单品评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 40,
+      "keyword": "AI思维导图工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 41,
+      "keyword": "AI写代码入门教程",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 42,
+      "keyword": "Perplexity AI搜索评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 43,
+      "keyword": "AI设计工具推荐",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 44,
+      "keyword": "AI读PDF工具对比",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 45,
+      "keyword": "AI营销文案生成",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 46,
+      "keyword": "月之暗面Kimi长文本能力",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 47,
+      "keyword": "AI客户管理CRM工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 48,
+      "keyword": "Prompt提示词技巧大全",
+      "category": "教程",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 49,
+      "keyword": "AI配音工具推荐",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 50,
+      "keyword": "AI搜索引擎对比",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 51,
+      "keyword": "AI会议纪要工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 52,
+      "keyword": "Midjourney新手教程",
+      "category": "教程",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 53,
+      "keyword": "AI帮你做Excel报表",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 54,
+      "keyword": "讯飞星火大模型评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 55,
+      "keyword": "AI图片增强修复工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 56,
+      "keyword": "AI自动化办公流程",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 57,
+      "keyword": "Claude 3.5使用体验",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 58,
+      "keyword": "AI电商工具合集",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 59,
+      "keyword": "AI写周报日报",
+      "category": "实用教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 60,
+      "keyword": "AI语音克隆工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 61,
+      "keyword": "秘塔AI搜索评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 62,
+      "keyword": "AI做海报设计",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 63,
+      "keyword": "GPT-4o vs Claude Opus",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 64,
+      "keyword": "AI数字人工具",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 65,
+      "keyword": "AI取名起名工具",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 66,
+      "keyword": "AI帮你写公众号文章",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 67,
+      "keyword": "文心一言4.0评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 68,
+      "keyword": "AI知识库搭建工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 69,
+      "keyword": "AI智能体Agent入门",
+      "category": "趋势",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 70,
+      "keyword": "用AI做短视频脚本",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 71,
+      "keyword": "AI写小说工具评测",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 72,
+      "keyword": "Stable Diffusion本地部署",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "high",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 73,
+      "keyword": "AI网页设计工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 74,
+      "keyword": "腾讯混元大模型评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 75,
+      "keyword": "AI运营效率工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 76,
+      "keyword": "AI英语学习工具推荐",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 77,
+      "keyword": "Suno AI音乐创作教程",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 78,
+      "keyword": "AI改图扩图工具",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 79,
+      "keyword": "大学生必备AI工具",
+      "category": "工具合集",
+      "tier": 1,
+      "difficulty": "medium",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 80,
+      "keyword": "AI生成思维导图教程",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 81,
+      "keyword": "Claude使用技巧10条",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 82,
+      "keyword": "AI写邮件工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 83,
+      "keyword": "AI抠图工具对比",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 84,
+      "keyword": "个人知识管理AI工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 85,
+      "keyword": "零代码搭建AI应用",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 86,
+      "keyword": "AI投资理财分析工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 87,
+      "keyword": "Coze扣子搭建教程",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 88,
+      "keyword": "AI法律咨询工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 89,
+      "keyword": "AI健康医疗助手",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 90,
+      "keyword": "AI PPT生成工具对比",
+      "category": "对比评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 91,
+      "keyword": "AI外语口语陪练",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 92,
+      "keyword": "WPS AI功能评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 93,
+      "keyword": "AI SEO优化工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 94,
+      "keyword": "用AI做数据可视化",
+      "category": "实用教程",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 95,
+      "keyword": "AI Agent工作流搭建",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "high",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 96,
+      "keyword": "AI换脸工具安全用法",
+      "category": "工具合集",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "high",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 97,
+      "keyword": "GitHub Copilot深度体验",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 98,
+      "keyword": "AI教育行业应用",
+      "category": "趋势",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 99,
+      "keyword": "AI写年终总结",
+      "category": "实用教程",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 100,
+      "keyword": "Dify开源AI平台评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 101,
+      "keyword": "AI产品经理工具箱",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 102,
+      "keyword": "AI绘画Prompt技巧",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 103,
+      "keyword": "AI自媒体运营全流程",
+      "category": "教程",
+      "tier": 3,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 104,
+      "keyword": "minimax海螺AI评测",
+      "category": "单品评测",
+      "tier": 2,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 105,
+      "keyword": "AI合同审查工具",
+      "category": "工具合集",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "low",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 106,
+      "keyword": "多模态AI工具横评",
+      "category": "对比评测",
+      "tier": 1,
+      "difficulty": "high",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 107,
+      "keyword": "AI时代必备技能",
+      "category": "趋势",
+      "tier": 3,
+      "difficulty": "low",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    },
+    {
+      "id": 108,
+      "keyword": "零基础用AI开发小程序",
+      "category": "教程",
+      "tier": 2,
+      "difficulty": "medium",
+      "searchVolume": "medium",
+      "used": false,
+      "usedDate": null
+    }
+  ]
+}
